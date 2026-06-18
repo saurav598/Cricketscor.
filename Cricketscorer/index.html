@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<div class="container">
+
+    <h1>🏏 Cricket Scorer</h1>
+
+
+    <div class="scoreboard">
+
+        <div class="card">
+            <h3>Total Score</h3>
+            <span id="score">0/0</span>
+        </div>
+
+        <div class="card">
+            <h3>Overs</h3>
+            <span id="overs">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Run Rate</h3>
+            <span id="runrate">0.00</span>
+        </div>
+
+    </div>
+
+    <div class="buttons">
+
+        <button class="run1" onclick="addRuns(1)">1</button>
+        <button class="run2" onclick="addRuns(2)">2</button>
+        <button class="run3" onclick="addRuns(3)">3</button>
+        <button class="run4" onclick="addRuns(4)">4</button>
+        <button class="run5" onclick="addRuns(5)">5</button>
+        <button class="run6" onclick="addRuns(6)">6</button>
+
+    </div>
+
+    <div class="actions">
+        <button class="wicket" onclick="wicket()">Wicket</button>
+        <button class="wide" onclick="wide()">Wide</button>
+        <button class="undo" onclick="undo()">Undo</button>
+    </div>
+    
+
+
+
+    <script src="script.js"></script>
+
+</div>
